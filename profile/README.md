@@ -28,7 +28,7 @@ Used by:
     - [Semantic Kernel](https://github.com/microsoft/semantic-kernel/blob/7e68276a4a85022dd4da255beae3263ab5cbf059/dotnet/src/VectorData/Chroma/README.md#L1): recommended for Chroma in .NET.
     - [LangChain.Databases](https://github.com/tryAGI/LangChain.Databases/blob/17c118f863ef1437b4ecaa0222081eb045b38a87/README.md#L36): recommended for Chroma in its README.
     - [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/integrations/community-projects#context-providers): listed among the .NET community projects.
-    - [.NET documentation](https://github.com/dotnet/docs/blob/39a3446bd3f15b1c8baa79825f1c42607d7bdc0d/docs/ai/vector-stores/overview.md#L106): listed among the vector store providers.
+    - [.NET documentation](https://learn.microsoft.com/en-us/dotnet/ai/vector-stores/overview#vector-store-providers): listed among the vector store providers.
     - [.NET data ingestion](https://learn.microsoft.com/en-us/dotnet/ai/conceptual/data-ingestion): linked for Chroma among the vector stores.
 - [CommunityToolkit.Aspire.Chroma](https://www.nuget.org/packages/CommunityToolkit.Aspire.Chroma): the Chroma client integration, in the [Aspire Community Toolkit](https://github.com/CommunityToolkit/Aspire/blob/523b84b27c5d019d242d95c2252046ba3619303c/src/CommunityToolkit.Aspire.Chroma/CommunityToolkit.Aspire.Chroma.csproj#L12) of the .NET Foundation.
 - [BotSharp.Plugin.Chroma](https://github.com/SciSharp/BotSharp/blob/c8f632bf13bb22aed53c8ba63d41ee9e0e0fb75b/src/Plugins/BotSharp.Plugin.Chroma/BotSharp.Plugin.Chroma.csproj#L14): the Chroma vector database plugin of BotSharp, by SciSharp.
