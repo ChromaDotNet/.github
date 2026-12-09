@@ -37,6 +37,7 @@ Used by:
 - [Testcontainers.Chroma](https://github.com/testcontainers/testcontainers-dotnet/blob/a6ce741af4dde9e8eb5f8c49bf2b90040b981187/tests/Testcontainers.Chroma.Tests/Testcontainers.Chroma.Tests.csproj#L14): the Chroma module of Testcontainers for .NET, tested with ChromaDotNet.Client.
 - [Semantic Kernel documentation](https://learn.microsoft.com/en-us/semantic-kernel/concepts/vector-store-connectors/out-of-the-box-connectors/chroma-connector?pivots=programming-language-csharp): the C# page of the Chroma connector on Microsoft Learn: CommunityToolkit.VectorData.Chroma, built on ChromaDotNet.Client.
 - [Microsoft Agent Framework community projects](https://github.com/microsoft/agent-framework/blob/c808d823d9a00ee5f1209f8618fc2a62b27024d7/dotnet/samples/community-projects.md#L20): CommunityToolkit.VectorData.Chroma, built on ChromaDotNet.Client, in the catalog of the .NET community projects, on Microsoft Learn.
+- [Aspire documentation](https://github.com/microsoft/aspire.dev/blob/426abdef654b930a5ac9da6db5b871be6c197a40/src/frontend/src/content/docs/integrations/databases/chroma/chroma-connect.mdx#L33): the page of the Chroma client integration on aspire.dev: CommunityToolkit.Aspire.Chroma, built on ChromaDotNet.Client.
 
 On the way:
 
